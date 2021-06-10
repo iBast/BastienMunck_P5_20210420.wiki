@@ -5,7 +5,7 @@
 ## Livrables
 [Estimation des issues](https://github.com/iBast/BastienMunck_P5_20210420/wiki/issues)
 
-[Arborescence du site](https://github.com/iBast/BastienMunck_P5_20210420/wiki/Arborescence)
+[Spécifications](https://github.com/iBast/BastienMunck_P5_20210420/wiki/Spécifications)
 
 [Schémas UML](https://github.com/iBast/BastienMunck_P5_20210420/wiki/Schémas-UML)
 
