@@ -1,6 +1,3 @@
-## Diagrame de package
-
-
 ## Cas d'utilisation
 ### Cas d'utilisation front
 ![use cases front](http://blog.bastienmunck.fr/assets/Users%20UC.svg)
