@@ -6,6 +6,10 @@
 ![use cases back](http://blog.bastienmunck.fr/assets/Admin%20UC.svg)
 
 ## Séquences
+### Inscription
+![Séquence inscription](http://blog.bastienmunck.fr/assets/inscription.svg)
+### Commentaire
+![Séquence commentaire](http://blog.bastienmunck.fr/assets/commentaire.svg)
 
 ## Diagrame de classes
 
