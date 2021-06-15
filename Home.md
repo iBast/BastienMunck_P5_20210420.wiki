@@ -9,7 +9,7 @@
 
 [Schémas UML](https://github.com/iBast/BastienMunck_P5_20210420/wiki/Schémas-UML)
 
-[Dernière analyse Cadacy](XX)
+[Dernière analyse Codacy](XX)
 
 [Redu final du site](https://blog.bastienmunck.fr)
 
