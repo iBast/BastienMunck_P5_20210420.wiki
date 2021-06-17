@@ -1,17 +1,18 @@
 ## Cas d'utilisation
 ### Cas d'utilisation front
-![use cases front](http://blog.bastienmunck.fr/assets/Users%20UC.svg)
+![use cases front](https://blog.bastienmunck.fr/assets/Users%20UC.svg)
 
 ### Cas d'utilisation back
-![use cases back](http://blog.bastienmunck.fr/assets/Admin%20UC.svg)
+![use cases back](https://blog.bastienmunck.fr/assets/Admin%20UC.svg)
 
 ## Séquences
 ### Inscription
-![Séquence inscription](http://blog.bastienmunck.fr/assets/inscription.svg)
+![Séquence inscription](https://blog.bastienmunck.fr/assets/inscription.svg)
 ### Commentaire
-![Séquence commentaire](http://blog.bastienmunck.fr/assets/commentaire.svg)
+![Séquence commentaire](https://blog.bastienmunck.fr/assets/commentaire.svg)
 
-## Diagrame de classes
+## Diagramme de classes
+![diagramme de classe](https://blog.bastienmunck.fr/assets/classes)
 
 ## modele physique de données
-![modele physique de données](http://blog.bastienmunck.fr/assets/mpd.png)
+![modele physique de données](https://blog.bastienmunck.fr/assets/mpd.png)
