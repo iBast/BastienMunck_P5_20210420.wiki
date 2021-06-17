@@ -12,7 +12,7 @@
 ![Séquence commentaire](https://blog.bastienmunck.fr/assets/commentaire.svg)
 
 ## Diagramme de classes
-![diagramme de classe](https://blog.bastienmunck.fr/assets/classes)
+![diagramme de classe](https://blog.bastienmunck.fr/assets/classes.svg)
 
 ## modele physique de données
 ![modele physique de données](https://blog.bastienmunck.fr/assets/mpd.png)
